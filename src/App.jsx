@@ -144,7 +144,9 @@ export default function App() {
               Record to timeline
             </label>
           </div>
-          <VirtualPiano activeKeys={activeKeys} onKeyPress={handleKeyPress} />
+          <div className="piano-scroll-wrapper">
+            <VirtualPiano activeKeys={activeKeys} onKeyPress={handleKeyPress} />
+          </div>
         </section>
 
         <section className="roll-section">
